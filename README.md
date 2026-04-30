@@ -73,7 +73,7 @@
 
 - [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sadgurusingh-thakur-695082267/)
 - [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:sadguruthakur366@gmail.com)
-- [![Portfolio](https://sadguruthakurportfolio.netlify.app/)
+-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue)](https://sadguruthakurportfolio.netlify.app/)
 
 
 ---
