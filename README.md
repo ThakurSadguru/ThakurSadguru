@@ -78,6 +78,6 @@
 
 
 ---
-📄 [View My Resume](https://github.com/anishshet/anishshet/blob/main/Anish_Shet.pdf)
+📄 [View My Resume](https://sadguruthakurportfolio.netlify.app/resume.pdf)
 
 *“Striving for excellence in every line of code.”*  
