@@ -13,7 +13,7 @@
 ## 🚀 About Me
 
 - 🎓 Masters in Computer Science  
-- 💼 .  
+- 💼 Software Engineer 
 - 🧠 Full Stack Java Developer with React, Bootstrap, Tailwind  
 - 🌐 Exploring AI, LLMs, and Machine Learning  
 
